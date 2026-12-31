@@ -1,0 +1,458 @@
+<!DOCTYPE html>
+<html lang="es-MX">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Lista de cumpleaños</title>
+<meta name="robots" content="noindex">
+<meta name="description" content="Algunas sugerencias para mi cumpleaños, con su precio, su enlace y la historia de cada una.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Por si gustan regalarme algo">
+<meta property="og:description" content="Algunas sugerencias para mi cumpleaños, con su precio, su enlace y la historia de cada una.">
+<meta property="og:url" content="https://valenzuelajesuspsico-ui.github.io/lista-de-regalos/">
+<meta property="og:image" content="https://valenzuelajesuspsico-ui.github.io/lista-de-regalos/img/vista-previa.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="claude:search" content="Lista de regalos de cumpleaños ilustrada e interactiva: tres cardigans, playeras, calcetines, bóxers y dos perfumes, cada uno con foto, talla, precio, fecha de entrega, enlace y su historia. Las prendas cuelgan de un perchero dibujado. Se ordena por precio o por fecha, se prueba qué va debajo de cada cardigan, se mueve el corte de la playera, se abre una maleta y se filtran las películas de Guy Ritchie por plataforma. También: wishlist, mesa de regalos.">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Dela+Gothic+One&family=Figtree:ital,wght@0,400..800;1,400..800&display=swap">
+<style>
+:root{color-scheme:light;--cielo:#8ECDF3;--papel:#FFFFFF;--vino:#6E1230;--noche:#2A0714;--tinta:#3A0A1B;--claro:#FFF1F4;--sol:#FFC72C;--riel:#5C0F29;--boton:#6E1230;--boton-t:#FFFFFF;--linea:rgba(58,10,27,.22)}
+@media (prefers-color-scheme:dark){:root:not([data-theme=light]){color-scheme:dark;--cielo:#11405B;--papel:#210A14;--vino:#5F0F2A;--noche:#150409;--tinta:#FCEBF0;--riel:#E3A9BA;--boton:#FFC72C;--boton-t:#2A0714;--linea:rgba(252,235,240,.24)}}
+:root[data-theme=dark]{color-scheme:dark;--cielo:#11405B;--papel:#210A14;--vino:#5F0F2A;--noche:#150409;--tinta:#FCEBF0;--riel:#E3A9BA;--boton:#FFC72C;--boton-t:#2A0714;--linea:rgba(252,235,240,.24)}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--cielo);color:var(--tinta);font:17px/1.6 Figtree,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3,blockquote p{font-family:"Dela Gothic One",Figtree,system-ui,sans-serif;font-weight:400;line-height:1.08;margin:0;text-wrap:balance}
+h1{font-size:clamp(34px,5.6vw,58px)}h2{font-size:clamp(30px,4.4vw,46px)}h3{font-size:20px}
+p{margin:0 0 1em}a{color:inherit;text-underline-offset:3px}
+svg{display:block;width:100%;height:auto}
+.banda{padding:clamp(40px,6vw,84px) max(5vw,18px)}.ancho{max-width:1160px;margin-inline:auto}
+.cielo{background:var(--cielo)}.papel{background:var(--papel)}
+.vino,.noche{color:var(--claro);--linea:rgba(255,241,244,.28);--boton:var(--sol);--boton-t:#2A0714}.vino{background:var(--vino)}.noche{background:var(--noche)}
+button,input{font:inherit;color:inherit}button,.boton{cursor:pointer}
+:focus-visible{outline:3px solid currentColor;outline-offset:3px}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<svg width="0" height="0" style="position:absolute;width:0;height:0" aria-hidden="true" focusable="false"><defs>
+<pattern id="punto" width="12" height="11" patternUnits="userSpaceOnUse"><path d="M0 1L6 8L12 1" fill="none" stroke="#000" stroke-opacity=".13" stroke-width="2.200"/></pattern>
+<pattern id="fino" width="7" height="6" patternUnits="userSpaceOnUse"><path d="M0 1L3.500 4.500L7 1" fill="none" stroke="#000" stroke-opacity=".17" stroke-width="1.300"/></pattern>
+<pattern id="arroz" width="9" height="9" patternUnits="userSpaceOnUse"><circle cx="2.200" cy="2.200" r="1.700" fill="#fff" opacity=".17"/><circle cx="6.700" cy="6.700" r="1.700" fill="#fff" opacity=".17"/></pattern>
+<pattern id="trenza" width="40" height="44" patternUnits="userSpaceOnUse"><path d="M12 0C12 14 28 8 28 22S12 30 12 44" fill="none" stroke="#000" stroke-opacity=".24" stroke-width="5"/><path d="M28 0C28 14 12 8 12 22S28 30 28 44" fill="none" stroke="#fff" stroke-opacity=".15" stroke-width="5"/><path d="M2 0V44M38 0V44" stroke="#000" stroke-opacity=".17" stroke-width="2.500"/></pattern>
+<pattern id="resorte" width="8" height="8" patternUnits="userSpaceOnUse"><path d="M2 0V8" stroke="#000" stroke-opacity=".17" stroke-width="2.600"/></pattern>
+<pattern id="rayas" width="11" height="11" patternUnits="userSpaceOnUse"><path d="M0 0H11V11H0Z" fill="#fff"/><path d="M2.500 0V11" stroke="#5FAEDD" stroke-width="3"/></pattern>
+<pattern id="t-puntos" width="34" height="34" patternUnits="userSpaceOnUse"><circle cx="8" cy="8" r="5" fill="#E8414E"/><circle cx="25" cy="8" r="5" fill="#8A8E98"/><circle cx="8" cy="25" r="5" fill="#8A8E98"/><circle cx="25" cy="25" r="5" fill="#5169B0"/></pattern>
+<pattern id="t-barras" width="66" height="54" patternUnits="userSpaceOnUse"><path d="M4 2h11v24h-11zM36 8h9v30h-9zM54 30h10v22h-10z" fill="#D8283A"/><path d="M20 20h10v32h-10zM50 0h8v22h-8z" fill="#8E1C2B"/></pattern>
+<path id="f-manga" d="M100 82C66 94 52 142 45 198C39 246 34 292 30 336L84 347C91 300 101 250 116 208Z"/><path id="f-puno" d="M29 330L86 342L82 373Q53 372 24 361Z"/>
+<path id="f-cuerpo" d="M150 52C130 62 112 70 96 83C108 116 114 150 114 192L110 372H290L286 192C286 150 292 116 304 83C288 70 270 62 250 52L207 240H193Z"/><path id="f-bajo" d="M110 368H290V394Q200 401 110 394Z"/>
+<path id="f-chal" d="M170 32C144 40 120 62 116 98C114 136 150 194 186 246L200 240C183 188 166 126 163 64Z"/><path id="f-pico" d="M172 34C156 39 146 47 142 55C147 120 162 196 186 254L200 246C183 190 168 126 165 62Z"/>
+<path id="f-boxer" d="M78 92H322C330 160 340 228 350 288L224 306L205 214H195L176 306L50 288C60 228 70 160 78 92Z"/><path id="f-cintura" d="M82 46H318L324 98Q200 106 76 98Z"/>
+<clipPath id="cp-manga"><use href="#f-manga"/></clipPath>
+<symbol id="atras-chal" viewBox="0 0 400 420"><path d="M150 56C166 26 234 26 250 56L207 240H193Z" fill="var(--b)"/><path d="M168 34Q200 24 232 34L238 66Q200 50 162 66Z" fill="var(--a)"/><path d="M168 34Q200 24 232 34L238 66Q200 50 162 66Z" fill="url(#resorte)"/><path d="M186 58h28v15h-28z" fill="#fff" opacity=".85"/></symbol>
+<symbol id="atras-pico" viewBox="0 0 400 420"><path d="M146 56C164 32 236 32 254 56L207 246H193Z" fill="var(--b)"/><path d="M170 36Q200 28 230 36L236 60Q200 46 164 60Z" fill="var(--c)"/><path d="M170 36Q200 28 230 36L236 60Q200 46 164 60Z" fill="url(#resorte)"/><path d="M186 54h28v15h-28z" fill="#fff" opacity=".85"/></symbol>
+<symbol id="c-gris" viewBox="0 0 400 420"><g id="c-gris-m"><use href="#f-manga" fill="var(--a)"/><use href="#f-manga" fill="url(#trenza)"/><path d="M116 208C101 250 91 300 84 347L66 343C73 292 84 236 108 180Z" fill="#000" opacity=".12"/><use href="#f-puno" fill="var(--b)"/><use href="#f-puno" fill="url(#resorte)"/></g><use href="#c-gris-m" transform="matrix(-1 0 0 1 400 0)"/><use href="#f-cuerpo" fill="var(--a)"/><use href="#f-cuerpo" fill="url(#trenza)"/><path d="M304 83C292 116 286 150 286 192L290 372H252C262 290 262 190 256 120C262 96 282 84 304 83Z" fill="#000" opacity=".1"/><use href="#f-bajo" fill="var(--b)"/><use href="#f-bajo" fill="url(#resorte)"/><path d="M128 326L170 314V324L128 336ZM272 326L230 314V324L272 336Z" fill="var(--b)"/><path d="M186 238h28V396h-28z" fill="var(--c)"/><path d="M186 238h28V396h-28z" fill="url(#resorte)" opacity=".7"/><path d="M214 238V396" stroke="#000" stroke-opacity=".25" stroke-width="2"/><g id="c-gris-s"><use href="#f-pico" fill="var(--c)"/><use href="#f-pico" fill="url(#resorte)" opacity=".7"/><path d="M142 55C147 120 162 196 186 254" fill="none" stroke="#000" stroke-opacity=".25" stroke-width="2.500"/></g><use href="#c-gris-s" transform="matrix(-1 0 0 1 400 0)"/><circle cx="200" cy="262" r="8" fill="var(--d)"/><circle cx="197" cy="259" r="2" fill="#fff" opacity=".45"/><circle cx="200" cy="298" r="8" fill="var(--d)"/><circle cx="197" cy="295" r="2" fill="#fff" opacity=".45"/><circle cx="200" cy="334" r="8" fill="var(--d)"/><circle cx="197" cy="331" r="2" fill="#fff" opacity=".45"/><circle cx="200" cy="370" r="8" fill="var(--d)"/><circle cx="197" cy="367" r="2" fill="#fff" opacity=".45"/></symbol>
+<symbol id="c-cafe" viewBox="0 0 400 420"><g id="c-cafe-m"><use href="#f-manga" fill="var(--a)"/><use href="#f-manga" fill="url(#fino)"/><path d="M116 208C101 250 91 300 84 347L66 343C73 292 84 236 108 180Z" fill="#000" opacity=".12"/><g clip-path="url(#cp-manga)"><ellipse cx="47" cy="236" rx="21" ry="35" transform="rotate(9 47 236)" fill="#8A4B22"/><ellipse cx="47" cy="236" rx="16.500" ry="30.500" transform="rotate(9 47 236)" fill="none" stroke="#E0B387" stroke-width="1.800" stroke-dasharray="4 4"/></g><use href="#f-puno" fill="var(--b)"/><use href="#f-puno" fill="url(#resorte)"/></g><use href="#c-cafe-m" transform="matrix(-1 0 0 1 400 0)"/><use href="#f-cuerpo" fill="var(--a)"/><use href="#f-cuerpo" fill="url(#fino)"/><path d="M304 83C292 116 286 150 286 192L290 372H252C262 290 262 190 256 120C262 96 282 84 304 83Z" fill="#000" opacity=".1"/><use href="#f-bajo" fill="var(--b)"/><use href="#f-bajo" fill="url(#resorte)"/><path d="M128 326L170 314V324L128 336ZM272 326L230 314V324L272 336Z" fill="var(--b)"/><path d="M186 238h28V396h-28z" fill="var(--c)"/><path d="M186 238h28V396h-28z" fill="url(#resorte)" opacity=".7"/><path d="M214 238V396" stroke="#000" stroke-opacity=".25" stroke-width="2"/><g id="c-cafe-s"><use href="#f-pico" fill="var(--c)"/><use href="#f-pico" fill="url(#resorte)" opacity=".7"/><path d="M142 55C147 120 162 196 186 254" fill="none" stroke="#000" stroke-opacity=".25" stroke-width="2.500"/></g><use href="#c-cafe-s" transform="matrix(-1 0 0 1 400 0)"/><circle cx="200" cy="262" r="8" fill="var(--d)"/><circle cx="197" cy="259" r="2" fill="#fff" opacity=".45"/><circle cx="200" cy="298" r="8" fill="var(--d)"/><circle cx="197" cy="295" r="2" fill="#fff" opacity=".45"/><circle cx="200" cy="334" r="8" fill="var(--d)"/><circle cx="197" cy="331" r="2" fill="#fff" opacity=".45"/><circle cx="200" cy="370" r="8" fill="var(--d)"/><circle cx="197" cy="367" r="2" fill="#fff" opacity=".45"/></symbol>
+<symbol id="c-azul" viewBox="0 0 400 420"><g id="c-azul-m"><use href="#f-manga" fill="var(--a)"/><use href="#f-manga" fill="url(#arroz)"/><path d="M116 208C101 250 91 300 84 347L66 343C73 292 84 236 108 180Z" fill="#000" opacity=".12"/><use href="#f-puno" fill="var(--b)"/><use href="#f-puno" fill="url(#resorte)"/></g><use href="#c-azul-m" transform="matrix(-1 0 0 1 400 0)"/><use href="#f-cuerpo" fill="var(--a)"/><use href="#f-cuerpo" fill="url(#arroz)"/><path d="M304 83C292 116 286 150 286 192L290 372H252C262 290 262 190 256 120C262 96 282 84 304 83Z" fill="#000" opacity=".1"/><use href="#f-bajo" fill="var(--b)"/><use href="#f-bajo" fill="url(#resorte)"/><g id="bolsa"><path d="M126 300h48v54q-24 6-48 0z" fill="var(--a)"/><path d="M126 300h48v54q-24 6-48 0z" fill="url(#arroz)"/><path d="M126 300h48v54q-24 6-48 0z" fill="none" stroke="#000" stroke-opacity=".25" stroke-width="2"/><path d="M125 290h50v15h-50z" fill="var(--c)"/><path d="M125 290h50v15h-50z" fill="url(#resorte)"/></g><use href="#bolsa" transform="matrix(-1 0 0 1 400 0)"/><path d="M186 238h28V396h-28z" fill="var(--c)"/><path d="M186 238h28V396h-28z" fill="url(#resorte)" opacity=".7"/><path d="M214 238V396" stroke="#000" stroke-opacity=".25" stroke-width="2"/><g id="c-azul-s"><use href="#f-chal" fill="var(--c)"/><use href="#f-chal" fill="url(#resorte)" opacity=".7"/><path d="M116 98C114 136 150 194 186 246" fill="none" stroke="#000" stroke-opacity=".28" stroke-width="3"/></g><use href="#c-azul-s" transform="matrix(-1 0 0 1 400 0)"/><circle cx="200" cy="262" r="8" fill="var(--d)"/><circle cx="197" cy="259" r="2" fill="#fff" opacity=".45"/><circle cx="200" cy="298" r="8" fill="var(--d)"/><circle cx="197" cy="295" r="2" fill="#fff" opacity=".45"/><circle cx="200" cy="334" r="8" fill="var(--d)"/><circle cx="197" cy="331" r="2" fill="#fff" opacity=".45"/><circle cx="200" cy="370" r="8" fill="var(--d)"/><circle cx="197" cy="367" r="2" fill="#fff" opacity=".45"/></symbol>
+<symbol id="playera" viewBox="0 0 400 420"><path d="M150 48C168 36 232 36 250 48C238 82 162 82 150 48Z" fill="var(--b)"/><path d="M150 46C128 54 106 62 90 74C68 98 44 142 32 180L90 208L112 172V384Q200 394 288 384V172L310 208L368 180C356 142 332 98 310 74C294 62 272 54 250 46C236 78 164 78 150 46Z" fill="var(--a)"/><path d="M288 172V384Q268 387 248 388C264 320 268 250 262 190Q276 186 288 172ZM368 180L310 208L300 190Q340 180 360 156Q364 168 368 180Z" fill="#000" opacity=".09"/><path d="M112 172C116 150 114 134 108 118M288 172C284 150 286 134 292 118" fill="none" stroke="var(--b)" stroke-width="2.500" stroke-linecap="round"/><path d="M150 46C164 78 236 78 250 46L262 50C244 96 156 96 138 50Z" fill="var(--c)"/><path d="M38 168L94 196M362 168L306 196M112 372Q200 382 288 372" fill="none" stroke="var(--b)" stroke-width="2" stroke-dasharray="5 4"/><path d="M187 60h26v15h-26z" fill="#fff"/></symbol>
+<symbol id="boxer" viewBox="0 0 400 330"><use href="#f-boxer" fill="var(--a)"/><path d="M322 92C330 160 340 228 350 288L290 297C294 220 290 150 276 92Z" fill="#000" opacity=".16"/><path d="M158 96C146 150 158 194 195 214M242 96C254 150 242 194 205 214M200 96V212" fill="none" stroke="#fff" stroke-opacity=".4" stroke-width="2.500"/><path d="M53 272L178 290M347 272L222 290" fill="none" stroke="#fff" stroke-opacity=".4" stroke-width="2.500" stroke-dasharray="5 4"/><use href="#f-cintura" fill="var(--c)"/><use href="#f-cintura" fill="url(#resorte)" opacity=".55"/><path d="M276 47H318L324 98Q300 100 280 101Z" fill="#000" opacity=".1"/></symbol>
+<symbol id="calcetin" viewBox="0 0 400 420"><path d="M116 42H206V214C206 236 218 248 240 262L312 304C344 324 338 372 298 374C240 376 172 366 138 334C112 310 116 268 116 226Z" fill="var(--a)"/><path d="M116 42H206V214C206 236 218 248 240 262L312 304C344 324 338 372 298 374C240 376 172 366 138 334C112 310 116 268 116 226Z" fill="url(#punto)"/><path d="M116 214C112 268 110 306 138 334C152 347 170 356 190 362C176 320 160 262 116 214Z" fill="var(--c)"/><path d="M262 274L312 304C344 324 338 372 298 374C284 374.500 270 374 256 373C244 340 246 304 262 274Z" fill="var(--c)"/><path d="M110 34Q161 24 212 34V84Q161 92 110 84Z" fill="var(--d)"/><path d="M110 34Q161 24 212 34V84Q161 92 110 84Z" fill="url(#resorte)"/></symbol>
+<symbol id="frasco" viewBox="0 0 400 420"><path d="M156 34h88q8 0 8 8v66h-104v-66q0-8 8-8z" fill="var(--d)"/><path d="M222 34h22q8 0 8 8v66h-30z" fill="#000" opacity=".25"/><path d="M160 42h9v58h-9z" fill="#fff" opacity=".3"/><path d="M172 108h56v22h-56z" fill="#D9DEE4"/><path d="M128 128H272Q306 128 306 162V366Q306 392 280 392H120Q94 392 94 366V162Q94 128 128 128Z" fill="#fff" opacity=".82"/><path d="M110 186H290V360Q290 376 274 376H126Q110 376 110 360Z" fill="var(--a)"/><path d="M110 186H290V204Q200 214 110 200Z" fill="var(--c)"/><path d="M262 146Q290 146 290 170V360Q290 376 274 376H244Q262 340 262 146Z" fill="#000" opacity=".1"/><path d="M118 150q0-8 8-8h6v214h-14z" fill="#fff" opacity=".75"/></symbol>
+<symbol id="cipres" viewBox="0 0 100 300"><path d="M44 268h12v30h-12z" fill="#5C3A1E"/><path d="M50 2C36 58 14 138 16 212C17 256 32 276 50 278C68 276 83 256 84 212C86 138 64 58 50 2Z" fill="#2C7560"/><path d="M50 2C64 58 86 138 84 212C83 256 68 276 50 278C64 240 68 120 50 2Z" fill="#1D5545"/><path d="M40 84Q34 104 36 122M34 140Q26 164 29 188M46 170Q40 196 44 222M30 208Q30 230 40 246" fill="none" stroke="#5DAE93" stroke-width="3.500" stroke-linecap="round"/></symbol>
+<symbol id="frasco2" viewBox="0 0 400 420"><path d="M160 36h80q8 0 8 8v60h-96v-60q0-8 8-8z" fill="#CF9553"/><path d="M216 36h24q8 0 8 8v60h-32z" fill="#000" opacity=".18"/><path d="M160 58Q200 50 248 60M156 82Q200 74 248 84" fill="none" stroke="#A8713A" stroke-width="3"/><path d="M172 104h56v22h-56z" fill="#F1DDB9"/><path d="M136 126H264Q292 126 292 154V366Q292 392 266 392H134Q108 392 108 366V154Q108 126 136 126Z" fill="#17443A"/><path d="M252 126H264Q292 126 292 154V366Q292 392 266 392H236Q254 340 252 126Z" fill="#000" opacity=".24"/><path d="M122 152q0-8 8-8h6v222h-14z" fill="#fff" opacity=".32"/><path d="M200 176C188 204 176 246 178 286C179 308 188 318 200 319C212 318 221 308 222 286C224 246 212 204 200 176ZM196 318h8v20h-8z" fill="#8FD0B6"/></symbol>
+</defs></svg>
+
+<style>
+.regalo{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:clamp(28px,5vw,72px);align-items:start}
+.titulo p{font-size:18px;margin:12px 0 26px;opacity:.86}
+.historia{font-size:19px;line-height:1.62;max-width:36em}.historia p:last-child{margin-bottom:0}
+.dibujo{margin-bottom:22px}
+.fichas{display:flex;flex-wrap:wrap;gap:8px}
+.ficha{min-height:44px;padding:8px 16px;border-radius:999px;border:2px solid currentColor;background:none;font-weight:700;font-size:16px;line-height:1.2}
+.ficha[aria-pressed=true]{background:var(--sol);border-color:var(--sol);color:#2A0714}
+dl{margin:0 0 6px;border-top:2px solid var(--linea)}dl div{display:grid;grid-template-columns:5.200em 1fr;gap:4px 14px;padding:11px 0;border-bottom:2px solid var(--linea)}dt{opacity:.8}dd{margin:0;font-weight:600}
+.boton{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:10px 20px;border-radius:12px;background:var(--boton);color:var(--boton-t);font-weight:800;text-decoration:none;border:0;transition:transform .15s;text-align:center;line-height:1.2}.boton:hover{transform:translateY(-2px)}
+.prod{display:grid;grid-template-columns:clamp(112px,34%,168px) minmax(0,1fr);gap:18px;padding:18px 0;align-items:start}.prod.sin{grid-template-columns:minmax(0,1fr)}
+.prod h3{font:800 19px/1.25 Figtree,system-ui,sans-serif;text-wrap:pretty}.prod p{margin:5px 0 0;font-size:16px;line-height:1.45}.prod .precio{font-size:23px;font-weight:800;line-height:1.2;margin-top:10px}.prod .boton{margin-top:14px}.plazo{display:inline-block;padding:5px 11px;border-radius:9px;font-weight:700;border:2px solid var(--linea)}.prod .plazo{margin-top:10px;font-size:15px;line-height:1.35}.plazo.si{background:#8ECDF3;border-color:#8ECDF3;color:#2A0714}.cielo .plazo.si{background:#fff;border-color:#fff}.plazo:empty{display:none}
+.prod .otra{font-size:15px;margin-top:14px;opacity:.9}
+.foto{display:block;align-self:start;width:100%;aspect-ratio:4/5;padding:0;border:0;border-radius:12px;overflow:hidden;background:#fff}.foto img{display:block;width:100%;height:100%;object-fit:cover;transition:transform .3s}.foto:hover img{transform:scale(1.040)}.foto.entera{aspect-ratio:1}.foto.entera img{object-fit:contain;padding:6px}
+.trio{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(16px,2.500vw,32px);margin-top:clamp(30px,4vw,54px)}.trio .prod{display:flex;flex-direction:column;align-items:stretch;padding:0;gap:16px}.trio .prod>div{display:flex;flex-direction:column;flex:1;align-items:flex-start}.trio .prod p:last-of-type{margin-bottom:14px}.trio .prod .boton{margin-top:auto}
+.duo{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 clamp(28px,5vw,72px);margin-top:clamp(20px,3vw,40px)}.duo .prod{border-top:2px solid var(--linea)}.foto svg{height:100%;padding:8px}
+@media(max-width:719px){.duo{grid-template-columns:minmax(0,1fr);margin-top:20px}}
+@media(min-width:720px){.izq,.der{position:sticky;top:32px}}
+@media(max-width:719px){.regalo{display:flex;flex-direction:column;gap:0;align-items:stretch}.izq,.der{display:contents}.titulo{order:1}.dibujo{order:2;margin-bottom:26px}.historia{order:3;font-size:18px}.datos{order:4;margin-top:18px}.trio{grid-template-columns:minmax(0,1fr);gap:0;margin-top:22px}.trio .prod{display:grid;grid-template-columns:clamp(112px,34%,168px) minmax(0,1fr);align-items:start;padding:18px 0;border-top:2px solid var(--linea)}.prod .boton{width:100%}}
+#vestir{max-width:400px;margin:0 auto 14px}
+#vestir .cd{display:none}#vestir .cd.on{display:inline}
+#vestir .capa{opacity:0;transform:translateY(-10px);transition:opacity .25s,transform .35s cubic-bezier(.2,1.400,.4,1)}#vestir .capa.on{opacity:1;transform:none}
+.centro{justify-content:center}.centro+.centro{margin-top:8px}
+.pie-dibujo{margin:12px 0 0;min-height:1.600em;text-align:center}
+dialog{border:0;border-radius:16px;padding:14px;background:#fff;color:#3A0A1B;max-width:min(92vw,540px);text-align:center}dialog::backdrop{background:rgba(20,3,10,.78)}dialog img{display:block;max-width:100%;max-height:72vh;margin:0 auto 12px;border-radius:8px}dialog .boton{background:#6E1230;color:#fff}
+</style>
+<style>
+.gris{--a:#5B5F65;--b:#41444A;--c:#6D7178;--d:#9A7450}.cafe{--a:#97887C;--b:#7A6C61;--c:#A8998C;--d:#3B2A20}.azul{--a:#2B3A63;--b:#1C2747;--c:#374A7E;--d:#0D1120}
+.blanca{--a:#fff;--b:#C9DCE8;--c:#E6F0F6}.negra{--a:#2A2A33;--b:#4A4A57;--c:#3A3A45}.marina{--a:#34466F;--b:#5A6C9C;--c:#435685}
+.p0{--a:#1F6F68;--c:#17544F;--d:#2C8A81}.p1{--a:#2A3356;--c:#1B2240;--d:#3D4978}.p2{--a:#4460AE;--c:#334A8C;--d:#5B78CB}.p3{--a:#858B92;--c:#676D74;--d:#A0A6AD}
+.bx{--a:#45454F;--c:#C8203A}.lima{--a:#DCE58A;--c:#EEF3B8;--d:#FFC72C}
+header.banda{overflow:hidden;padding-bottom:clamp(28px,4vw,48px)}
+.entrada{max-width:58ch;font-size:18px;margin:16px 0 18px}
+.aviso{display:flex;width:fit-content;max-width:100%;align-items:center;gap:13px;margin:0 0 28px;padding:11px 18px 11px 14px;border-radius:7px 14px 14px 7px;background:var(--sol);color:#2A0714;font-weight:700;line-height:1.35}.aviso::before{content:"";flex:none;width:12px;height:12px;border-radius:50%;background:var(--cielo)}
+.riel{display:grid;grid-template-columns:repeat(8,minmax(0,1fr));margin-inline:-6px}.riel .ancha{grid-column:span 2}
+.riel a{text-decoration:none;text-align:center;font-weight:700;line-height:1.25;padding-bottom:10px}
+.riel svg{overflow:visible}.riel .barra,.riel .tabla{fill:var(--riel)}.riel .gancho{fill:none;stroke:var(--tinta);stroke-width:3.400;stroke-linecap:round;stroke-linejoin:round}
+.riel svg>g{transform-origin:100px 24px;animation:mece 1.900s ease-in-out 1 both}.riel a:nth-child(2n) svg>g{animation-delay:.12s}.riel a:nth-child(3n) svg>g{animation-delay:.22s}.riel .ancha svg>g{transform-origin:200px -160px}
+.riel a:hover svg>g,.riel a:focus-visible svg>g{animation:mece2 1.100s ease-in-out infinite alternate}
+.riel span{display:inline-block;border-bottom:3px solid transparent}.riel a:hover span{border-color:currentColor}
+@keyframes mece{0%{transform:rotate(-7deg)}30%{transform:rotate(5deg)}60%{transform:rotate(-2.500deg)}82%{transform:rotate(1deg)}100%{transform:none}}
+@keyframes mece2{from{transform:rotate(-3deg)}to{transform:rotate(3deg)}}
+.solo-movil{display:none}
+@media(max-width:640px){.riel{grid-template-columns:repeat(3,minmax(0,1fr));row-gap:16px}.riel .ancha{grid-column:1/-1}.riel .ancha svg{width:66.660%;margin-inline:auto}.solo-movil{display:block}.riel a{font-size:15px}.entrada{font-size:17px;margin-bottom:16px}.aviso{margin-bottom:24px}}
+</style>
+<header class="banda cielo" id="inicio"><div class="ancho">
+<h1>Por si gustan regalarme algo</h1>
+<p class="entrada">Mi cumpleaños es el lunes 11 de enero (<span id="faltan">faltan 11 días</span>) y junté algunas sugerencias. Cada una trae su precio, cuándo llegaría, su enlace y la historia de por qué está aquí. Toquen lo que quieran ver.</p>
+<p class="aviso">Solo es una sugerencia, no es lo que debe ser como regalo.</p>
+<nav class="riel" aria-label="Regalos de la lista">
+<a href="#cardigans" data-c="gris"><svg viewBox="0 0 200 250" aria-hidden="true"><rect class="barra" x="-3000" y="20" width="9000" height="9"/><g class="gris"><path class="gancho" d="M88 25a12 12 0 1 1 17 11q-5 3-5 9v14"/><use href="#atras-pico" x="4" y="42" width="192" height="202"/><use href="#c-gris" x="4" y="42" width="192" height="202"/></g></svg><span>Cardigan gris</span></a>
+<a href="#cardigans" data-c="cafe"><svg viewBox="0 0 200 250" aria-hidden="true"><g class="cafe"><path class="gancho" d="M88 25a12 12 0 1 1 17 11q-5 3-5 9v14"/><use href="#atras-pico" x="4" y="42" width="192" height="202"/><use href="#c-cafe" x="4" y="42" width="192" height="202"/></g></svg><span>Cardigan café</span></a>
+<a href="#cardigans" data-c="azul"><svg viewBox="0 0 200 250" aria-hidden="true"><g class="azul"><path class="gancho" d="M88 25a12 12 0 1 1 17 11q-5 3-5 9v14"/><use href="#atras-chal" x="4" y="42" width="192" height="202"/><use href="#c-azul" x="4" y="42" width="192" height="202"/></g></svg><span>Cardigan azul</span></a>
+<a href="#playeras"><svg viewBox="0 0 200 250" aria-hidden="true"><rect class="barra solo-movil" x="-3000" y="20" width="9000" height="9"/><g><path class="gancho" d="M88 25a12 12 0 1 1 17 11q-5 3-5 9v14M100 58L64 76M100 58l36 18"/><g class="blanca"><use href="#playera" x="26" y="38" width="170" height="179"/></g><g class="marina"><use href="#playera" x="14" y="44" width="170" height="179"/></g><g class="negra"><use href="#playera" x="2" y="50" width="170" height="179"/></g></g></svg><span>Playeras</span></a>
+<a href="#calcetines"><svg viewBox="0 0 200 250" aria-hidden="true"><g><path class="gancho" d="M88 25a12 12 0 1 1 17 11q-5 3-5 9v14M18 61h164"/><g class="p3"><use href="#calcetin" x="102" y="60" width="112" height="118"/></g><g class="p2"><use href="#calcetin" x="63" y="60" width="112" height="118"/></g><g class="p1"><use href="#calcetin" x="24" y="60" width="112" height="118"/></g><g class="p0"><use href="#calcetin" x="-15" y="60" width="112" height="118"/></g><path d="M26 56h8v20h-8z" fill="#FFC72C"/><path d="M65 56h8v20h-8z" fill="#FFC72C"/><path d="M104 56h8v20h-8z" fill="#FFC72C"/><path d="M143 56h8v20h-8z" fill="#FFC72C"/></g></svg><span>Calcetines</span></a>
+<a href="#boxers"><svg viewBox="0 0 200 250" aria-hidden="true"><g class="bx"><path class="gancho" d="M88 25a12 12 0 1 1 17 11q-5 3-5 9v14M50 62h100"/><use href="#boxer" x="8" y="48" width="184" height="152"/><path d="M52 58h10v24h-10zM138 58h10v24h-10z" fill="#FFC72C"/></g></svg><span>Bóxers</span></a>
+<a href="#perfume" class="ancha"><svg viewBox="0 0 400 250" aria-hidden="true"><rect class="barra solo-movil" x="-3000" y="20" width="9000" height="9"/><g><path class="gancho" d="M52 24V212M348 24V212"/><path class="tabla" d="M36 210h328v10h-328z"/><g class="lima"><use href="#frasco" x="72" y="83" width="132" height="138"/></g><use href="#frasco2" x="196" y="83" width="132" height="138"/></g></svg><span>Perfumes</span></a>
+</nav>
+</div></header>
+
+<style>
+.filas{border-top:2px solid var(--linea)}
+.fila{display:grid;grid-template-columns:minmax(0,1fr) 13.500em;gap:4px 18px;align-items:center;padding:12px 0;border-bottom:2px solid var(--linea);text-decoration:none}
+.fila b{display:block;font-size:18px;font-weight:800;line-height:1.25}.fila small{font-size:15px;opacity:.8}.fila:hover b{text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:3px}
+.fila span{display:grid;grid-template-columns:1fr 1fr;gap:14px;text-align:right}.fila strong{font-weight:800;font-variant-numeric:tabular-nums}.fila em{font-style:normal;white-space:nowrap}.fila em.ok::before{content:"✓ ";font-weight:800}
+.dia{background:var(--sol);color:#2A0714;font-weight:800;padding:11px 14px;border-radius:10px;margin:8px 0;line-height:1.3}.dia+.fila{border-top:0}
+.nota{font-size:16px;opacity:.86;margin:20px 0 0;max-width:36em}
+#precios .regalo{align-items:start}
+@media(max-width:719px){.fila{grid-template-columns:minmax(0,1fr) auto}.fila span{display:block}.fila strong{display:block}#precios .nota{margin-top:18px}#precios .cab{margin-bottom:22px}}
+</style>
+<section class="banda papel" id="precios"><div class="ancho regalo">
+<div class="cab"><h2>Cuánto cuesta y cuándo llega</h2>
+<div class="fichas" id="orden" role="group" aria-label="Cómo ordenar la lista" style="margin-top:20px"><button class="ficha" type="button" data-k="f" aria-pressed="true">Lo que llega antes</button><button class="ficha" type="button" data-k="p" aria-pressed="false">Lo de menor precio</button></div>
+<p class="nota">Fechas si lo piden hoy, <span id="hoy">jueves 31 de diciembre</span>, con entrega en mi casa, en Tijuana. Las calculo con los precios y tiempos que daban las tiendas el 31 de diciembre de 2026, así que confírmenlos al comprar.</p></div>
+<div class="filas" id="filas">
+<a class="fila" href="#calcetines" data-f="8" data-p="429.99" data-d="8" data-h="8"><div><b>Calcetines, 4 pares</b><small>Doctor’s Select</small></div><span><strong>$429.99</strong><em class="ok">vie 8 ene</em></span></a>
+<a class="fila" href="#cardigans" data-f="9" data-p="716.44" data-d="9" data-h="9"><div><b>Cardigan gris trenzado</b><small>Runcati</small></div><span><strong>$716.44</strong><em class="ok">sáb 9 ene</em></span></a>
+<a class="fila" href="#playeras" data-f="9.1" data-p="1395.35" data-d="9" data-h="9"><div><b>Playeras, paquete de 3</b><small>Into the AM</small></div><span><strong>$1,395.35</strong><em class="ok">sáb 9 ene</em></span></a>
+<a class="fila" href="#perfume" data-f="10" data-p="859.0" data-d="10" data-h="10"><div><b>Eternity, 200&nbsp;ml</b><small>Calvin Klein</small></div><span><strong>$859.00</strong><em class="ok">dom 10 ene</em></span></a>
+<div class="dia" id="dia" data-f="10.990" data-p="0">Lunes 11 de enero, mi cumpleaños</div>
+<a class="fila" href="#cardigans" data-f="11" data-p="1399.2" data-d="11" data-h="12"><div><b>Cardigan café con parches</b><small>JMIERR</small></div><span><strong>$1,399.20</strong><em>11 o 12 ene</em></span></a>
+<a class="fila" href="#boxers" data-f="11.5" data-p="815.82" data-d="11" data-h="12"><div><b>Bóxers, paquete de 3</b><small>Pair of Thieves</small></div><span><strong>$815.82</strong><em>11 o 12 ene</em></span></a>
+<a class="fila" href="#cardigans" data-f="12.5" data-p="2802.0" data-d="12" data-h="14"><div><b>Cardigan azul de cuello chal</b><small>PJ Paul Jones</small></div><span><strong>$2,802.00</strong><em>12 a 14 ene</em></span></a>
+<a class="fila" href="#playeras" data-f="98" data-p="455"><div><b>Playeras, paquete de 2</b><small>Hanes Beefy-T</small></div><span><strong>$400 a $510</strong><em>según tienda</em></span></a>
+<a class="fila" href="#perfumes" data-f="99" data-p="4600.0"><div><b>Cypress &amp; Grapevine, 100&nbsp;ml</b><small>Jo Malone London</small></div><span><strong>$4,600.00</strong><em>según tienda</em></span></a>
+</div>
+</div></section>
+
+<section class="banda vino" id="cardigans"><div class="ancho"><div class="regalo">
+<div class="izq">
+<div class="dibujo">
+<svg id="vestir" viewBox="6 -8 388 412" role="img" aria-label="Cardigan con distintas prendas debajo">
+<g class="cd gris on" data-c="gris"><use href="#atras-pico" width="400" height="420"/></g><g class="cd cafe" data-c="cafe"><use href="#atras-pico" width="400" height="420"/></g><g class="cd azul" data-c="azul"><use href="#atras-chal" width="400" height="420"/></g>
+<g class="capa on" data-capa="playera"><path d="M146 62H254L214 246H186Z" fill="#fff"/><path d="M160 54C176 44 224 44 240 54C236 90 164 90 160 54Z" fill="#C9DCE8"/><path d="M156 56C162 100 238 100 244 56" fill="none" stroke="#E6F0F6" stroke-width="11"/><path d="M151 62C162 110 238 110 249 62" fill="none" stroke="#000" stroke-opacity=".16" stroke-width="2"/><path d="M220 100L254 62L214 246H200Q216 170 220 100Z" fill="#000" opacity=".07"/></g>
+<g class="capa" data-capa="camisa"><path d="M146 60H254L214 246H186Z" fill="url(#rayas)"/><path d="M168 42Q200 30 232 42L226 74H174Z" fill="#B9DCF1"/><path d="M174 62L200 118L226 62Q200 76 174 62Z" fill="#8FBFDD"/><path d="M200 112V244" stroke="#4E95C0" stroke-width="2"/><g fill="#fff" stroke="#4E95C0" stroke-width="1.500"><circle cx="200" cy="140" r="4"/><circle cx="200" cy="174" r="4"/><circle cx="200" cy="208" r="4"/></g><path d="M168 40L200 114L172 136L146 72Z" fill="#fff"/><path d="M232 40L200 114L228 136L254 72Z" fill="#EDF5FA"/><path d="M168 40L200 114L172 136L146 72M232 40L200 114L228 136L254 72" fill="none" stroke="#4E95C0" stroke-width="2" stroke-linejoin="round"/></g>
+<g class="capa" data-capa="corbata"><path d="M146 60H254L214 246H186Z" fill="url(#rayas)"/><path d="M168 42Q200 30 232 42L226 70H174Z" fill="#B9DCF1"/><path d="M193 100H207L220 206L200 244L180 206Z" fill="#8A1A40"/><path d="M193 100H207L220 206L200 244L180 206Z" fill="url(#punto)"/><path d="M185 74H215L208 104H192Z" fill="#A62C55"/><path d="M168 40L194 84L172 126L146 72Z" fill="#fff"/><path d="M232 40L206 84L228 126L254 72Z" fill="#EDF5FA"/><path d="M168 40L194 84L172 126L146 72M232 40L206 84L228 126L254 72" fill="none" stroke="#4E95C0" stroke-width="2" stroke-linejoin="round"/></g>
+<g class="capa" data-capa="alto"><path d="M146 62H254L214 246H186Z" fill="#B98A5A"/><path d="M158 6Q200 -4 242 6L248 72Q200 98 152 72Z" fill="#CF9E6B"/><path d="M158 6Q200 -4 242 6L248 72Q200 98 152 72Z" fill="url(#resorte)"/><path d="M158 6Q200 16 242 6Q200 -4 158 6Z" fill="#7C5632"/><path d="M155 42Q200 60 245 42" fill="none" stroke="#000" stroke-opacity=".3" stroke-width="3"/><path d="M146 62H254L214 246H186Z" fill="url(#resorte)" opacity=".6"/></g>
+<g class="cd gris on" data-c="gris"><use href="#c-gris" width="400" height="420"/></g><g class="cd cafe" data-c="cafe"><use href="#c-cafe" width="400" height="420"/></g><g class="cd azul" data-c="azul"><use href="#c-azul" width="400" height="420"/></g>
+</svg>
+<div class="fichas centro" id="cual" role="group" aria-label="Qué cardigan"><button class="ficha" type="button" data-v="gris" aria-pressed="true">Gris</button><button class="ficha" type="button" data-v="cafe" aria-pressed="false">Café</button><button class="ficha" type="button" data-v="azul" aria-pressed="false">Azul</button></div>
+<div class="fichas centro" id="capas" role="group" aria-label="Qué lleva debajo"><button class="ficha" type="button" data-v="playera" aria-pressed="true">Playera</button><button class="ficha" type="button" data-v="camisa" aria-pressed="false">Camisa</button><button class="ficha" type="button" data-v="corbata" aria-pressed="false">Camisa y corbata</button><button class="ficha" type="button" data-v="alto" aria-pressed="false">Cuello alto</button></div>
+<p class="pie-dibujo" id="capa-nota" aria-live="polite">El gris con playera, para un día cualquiera.</p>
+</div>
+</div>
+<div class="der">
+<div class="titulo"><h2>Cardigans</h2><p>Suéter abierto al frente, para traer encima de casi cualquier cosa. Van tres opciones, todas en talla XL.</p></div>
+<div class="historia">
+<p>Suele ser el estilo que me gusta. No es que yo sea formal, es que me gusta lo versátil: algo que se pueda combinar con varias prendas sin quedar encasillado en una categoría.</p>
+<p>Para mayores referencias pueden consultar cualquiera de <a href="#peliculas">las películas de Guy Ritchie</a>, en especial <i>RocknRolla</i>, <i>Snatch</i> y la que no puede faltar, <i>The Gentlemen</i>. En esa última fíjense en Raymond, el personaje de Charlie Hunnam. Trae un cardigan camel de cuello chal (<a href="https://fromtailorswithlove.co.uk/the-gentlemen-this-is-the-english-way-83" target="_blank" rel="noopener">aquí se ve</a>) y lo lleva con camisa y corbata sin que parezca vestido para la oficina ni para una fiesta. De los tres, el azul es el que más se le parece.</p>
+</div>
+</div>
+</div>
+<div class="trio">
+<article class="prod"><button class="foto " type="button" aria-label="Ampliar la foto"><img src="img/cardigan-gris.jpg" alt="Cardigan gris oscuro de punto trenzado sobre camisa blanca" width="430" height="576" loading="lazy"></button><div><h3>Gris oscuro, de punto trenzado</h3><p>Runcati. Cuello en V, botones y bolsillos.</p><p class="precio">$716.44</p><p class="llega" data-d="9" data-h="9">Llega el sábado 9 de enero.</p><p class="plazo si">A tiempo para el 11, si lo piden a más tardar el 2 de enero</p><a class="boton" href="https://www.amazon.com.mx/dp/B0F6N393XR?th=1&amp;psc=1" target="_blank" rel="noopener">Ver en Amazon</a></div></article>
+<article class="prod"><button class="foto " type="button" aria-label="Ampliar la foto"><img src="img/cardigan-cafe.jpg" alt="Cardigan café claro con parches de ante en los codos" width="396" height="490" loading="lazy"></button><div><h3>Café claro, con parches en los codos</h3><p>JMIERR. Punto fino, parches de ante y dos bolsillos.</p><p class="precio">$1,399.20</p><p class="llega" data-d="11" data-h="12">Llega entre el 11 y el 12 de enero.</p><p class="plazo">Muy justo para el 11</p><a class="boton" href="https://www.amazon.com.mx/dp/B0H1BFC5CK?th=1&amp;psc=1" target="_blank" rel="noopener">Ver en Amazon</a></div></article>
+<article class="prod"><button class="foto " type="button" aria-label="Ampliar la foto"><img src="img/cardigan-azul.jpg" alt="Cardigan azul oscuro de cuello chal" width="396" height="518" loading="lazy"></button><div><h3>Azul oscuro, de cuello chal</h3><p>PJ Paul Jones. Punto con textura, botones y bolsillos.</p><p class="precio">$2,802.00</p><p class="llega" data-d="12" data-h="14">Llega entre el 12 y el 14 de enero.</p><p class="plazo">Llegaría después del 11</p><a class="boton" href="https://www.amazon.com.mx/dp/B0D986ZQRW?th=1&amp;psc=1" target="_blank" rel="noopener">Ver en Amazon</a></div></article>
+</div>
+</div></section>
+
+<style>
+.tres{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin:14px 0 38px}
+.peli{display:block;text-decoration:none;transition:opacity .2s}.peli b{display:block;line-height:1.25}.peli small{display:block;font-size:15px;line-height:1.4}
+.tres .peli{background:var(--sol);color:#2A0714;border-radius:14px;padding:20px 20px 18px}.tres .peli b{font:400 25px/1.1 "Dela Gothic One",Figtree,sans-serif;margin-bottom:8px;overflow-wrap:anywhere}
+.lista{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:44px;margin-top:10px;border-top:2px solid var(--linea)}
+.lista .peli{padding:13px 0;border-bottom:2px solid var(--linea)}.lista .peli b{font-size:18px}.lista small{opacity:.85}.peli:hover b{text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:3px}
+.peli.no{opacity:.5}.tres .peli.no{background:none;color:var(--claro);box-shadow:inset 0 0 0 2px var(--linea);opacity:.7}.peli.si.enl b::after{content:" ✓";color:var(--sol)}
+#cuenta{font-size:19px;margin:16px 0 34px}
+@media(max-width:719px){.tres{grid-template-columns:minmax(0,1fr);gap:10px}.lista{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="banda noche" id="peliculas"><div class="ancho">
+<div class="titulo"><h2>Las películas de Guy Ritchie</h2><p>Cada título lleva a su página, con sinopsis, avance y dónde verla en México. Marquen las plataformas que tienen.</p></div>
+<div class="fichas" id="plataformas" role="group" aria-label="Plataformas que tienen"></div>
+<p id="cuenta" aria-live="polite"></p>
+<h3>Empiecen por estas tres</h3><div class="tres" id="tres"></div>
+<h3>Las demás, por año</h3><div class="lista" id="lista"></div>
+</div></section>
+
+<style>
+#corte-dibujo{max-width:420px;margin-inline:auto}
+.corte{display:grid;gap:8px;max-width:420px;margin:0 auto}.corte label{display:flex;justify-content:space-between;font-weight:700}
+input[type=range]{-webkit-appearance:none;appearance:none;width:100%;height:44px;background:none;margin:0;cursor:pointer}
+input[type=range]::-webkit-slider-runnable-track{height:10px;border-radius:9px;background:linear-gradient(90deg,#8ECDF3 0 16%,var(--linea) 16%)}input[type=range]::-moz-range-track{height:10px;border-radius:9px;background:linear-gradient(90deg,#8ECDF3 0 16%,var(--linea) 16%)}
+input[type=range]::-webkit-slider-thumb{-webkit-appearance:none;width:32px;height:32px;margin-top:-11px;border-radius:50%;background:var(--boton);border:4px solid var(--papel);box-shadow:0 0 0 2px var(--boton)}input[type=range]::-moz-range-thumb{width:26px;height:26px;border-radius:50%;background:var(--boton);border:4px solid var(--papel);box-shadow:0 0 0 2px var(--boton)}
+#veredicto{font:400 22px/1.2 "Dela Gothic One",Figtree,sans-serif;margin:0;min-height:1.200em}
+blockquote{margin:22px 0 24px}blockquote p{font-size:clamp(25px,3.200vw,34px);margin:0 0 10px}blockquote footer{font-size:16px;opacity:.86}
+</style>
+<section class="banda papel" id="playeras"><div class="ancho"><div class="regalo">
+<div class="izq">
+<div class="dibujo">
+<svg id="corte-dibujo" viewBox="14 26 372 376" role="img" aria-label="Playera que cambia de corte clásico a ajustado">
+<path d="M150 48C168 36 232 36 250 48C238 82 162 82 150 48Z" fill="#22304F"/>
+<path id="cl" fill="#3B4F80"/><path id="cl-sombra" fill="#000" opacity=".16"/>
+<path id="arrugas" fill="none" stroke="#A9B8E0" stroke-width="3.500" stroke-linecap="round" opacity="0"/>
+<path d="M150 46C164 78 236 78 250 46L262 50C244 96 156 96 138 50Z" fill="#4D6399"/><path d="M182 58h36v20h-36z" fill="#fff"/><text x="200" y="73.500" text-anchor="middle" font-family="Figtree,sans-serif" font-weight="800" font-size="15" fill="#3A0A1B">XL</text>
+<path id="fantasma" fill="none" stroke="currentColor" stroke-width="2.500" stroke-dasharray="7 6" opacity="0"/>
+</svg>
+<div class="corte"><label for="corte"><span>Clásico</span><span>Ajustado</span></label><input type="range" id="corte" min="0" max="100" value="0" aria-describedby="veredicto"><p id="veredicto" aria-live="polite">Clásico. Así, por favor.</p></div>
+</div>
+<div class="datos"><dl><div><dt>Talla</dt><dd>XL, no 2XL: de 46 a 48 pulgadas de pecho (117 a 122 cm)</dd></div><div><dt>Busquen</dt><dd>Corte clásico (<i>classic fit</i> o <i>regular fit</i>)</dd></div><div><dt>Eviten</dt><dd>Slim fit, corte fit, ajustado, entallado</dd></div></dl>
+</div>
+</div>
+<div class="der">
+<div class="titulo"><h2>Playeras básicas</h2><p>Ropa de diario, para combinar con todo lo demás. Van dos opciones, las dos en XL.</p></div>
+<div class="historia">
+<p>En talla XL y de corte clásico. Por favor eviten el <i>slim fit</i>, el corte <i>fit</i>, el ajustado y toda esa familia. La ropa básica no debe perder su esencialidad, que es servir para cualquier ocasión y con cualquier tipo de combinación.</p>
+<blockquote><p>«Lo que no sobresale es lo que se arraiga»</p><footer>Pablo Fernández Christlieb, <cite><a href="http://dialogosaca.blogspot.com/2010/06/la-forma-de-los-miercoles-un-viernes.html" target="_blank" rel="noopener">La forma de los miércoles</a></cite> (2009)</footer></blockquote>
+<p>Nadie se acuerda de qué playera traía uno puesta, y sin embargo es la que sale en casi todas las fotos.</p>
+</div>
+</div>
+</div>
+<div class="duo">
+<article class="prod"><div class="foto entera"><svg viewBox="0 0 400 420" role="img" aria-label="Dibujo de dos playeras negras lisas"><g class="negra"><use href="#playera" x="86" y="34" width="296" height="311" opacity=".55"/><use href="#playera" x="18" y="76" width="296" height="311"/></g></svg></div><div><h3>Hanes Beefy-T, paquete de 2</h3><p>De corte clásico y recto, lisa y de algodón grueso. En negro; también hay blanca y azul marino. <b>Talla&nbsp;XL.</b></p><p class="precio">Entre $400 y $510</p><p>La fecha de entrega la da Amazon al abrir el enlace.</p><a class="boton" href="https://www.amazon.com.mx/dp/B00JUM6Z2G?th=1&amp;psc=1" target="_blank" rel="noopener">Ver en Amazon</a></div></article>
+<article class="prod"><button class="foto " type="button" aria-label="Ampliar la foto"><img src="img/playeras.jpg" alt="Paquete de tres playeras: negra, azul marino y blanca" width="420" height="488" loading="lazy"></button><div><h3>Into the AM, paquete de 3</h3><p>Negra, azul marino y blanca, con un logo pequeño al pecho. Amazon le dice «ajustada»; es la única excepción, porque la elegí yo. <b>Talla&nbsp;XL.</b></p><p class="precio">$1,395.35</p><p class="llega" data-d="9" data-h="9">Llega el sábado 9 de enero.</p><p class="plazo si">A tiempo para el 11, si lo piden a más tardar el 2 de enero</p><a class="boton" href="https://a.co/d/0bjOO4c5" target="_blank" rel="noopener">Ver en Amazon</a></div></article>
+</div>
+</div></section>
+
+<style>
+.tocar{display:block;width:100%;max-width:440px;margin:0 auto;padding:0;border:0;background:none;-webkit-tap-highlight-color:transparent}.tocar use,.tocar path{transition:fill .25s}
+.pie{transform-box:fill-box;transform-origin:50% 100%}.pie.i{transform:rotate(-9deg)}.pie.d{transform:rotate(9deg)}
+.tocar:hover .pie.i,.mueve .pie.i{animation:pi .42s ease-in-out 4 alternate}.tocar:hover .pie.d,.mueve .pie.d{animation:pd .42s ease-in-out 4 alternate .1s}
+@keyframes pi{from{transform:rotate(-9deg)}to{transform:rotate(-20deg)}}@keyframes pd{from{transform:rotate(9deg)}to{transform:rotate(20deg)}}
+.estira{animation:es .5s cubic-bezier(.3,1.600,.5,1)}@keyframes es{0%{transform:none}35%{transform:scaleX(1.080)}100%{transform:none}}
+</style>
+<section class="banda cielo" id="calcetines"><div class="ancho regalo">
+<div class="izq">
+<div class="dibujo"><button class="tocar p0" id="pies" type="button" aria-label="Mover los pies y cambiar el color"><svg viewBox="10 8 420 358" aria-hidden="true">
+<path d="M24 304Q20 268 60 266Q220 252 380 266Q420 268 416 304V326Q416 362 376 362H64Q24 362 24 326Z" fill="#8A1A40"/><path d="M24 322Q220 338 416 322V326Q416 362 376 362H64Q24 362 24 326Z" fill="#000" opacity=".2"/><path d="M36 296Q220 280 404 296" fill="none" stroke="#fff" stroke-opacity=".35" stroke-width="3" stroke-dasharray="8 7"/>
+<defs><clipPath id="suela"><path d="M150 304C112 304 104 264 110 216C114 178 92 152 88 106C84 54 116 26 156 28C198 30 212 72 210 116C208 160 196 180 196 218C196 264 190 304 150 304Z"/></clipPath></defs>
+<g class="pie i"><g id="planta" clip-path="url(#suela)"><path d="M70 10H230V320H70Z" fill="var(--a)"/><path d="M70 10H230V320H70Z" fill="url(#punto)"/><path d="M70 10H230V84Q150 112 70 80Z" fill="var(--c)"/><path d="M70 80Q150 112 230 84" fill="none" stroke="var(--d)" stroke-width="5"/><path d="M70 320V252Q150 230 230 252V320Z" fill="var(--c)"/><path d="M96 150Q150 168 206 152M98 166Q150 184 204 168M102 182Q150 200 202 184M106 198Q150 215 200 200" fill="none" stroke="var(--d)" stroke-opacity=".75" stroke-width="3"/><path d="M168 10H230V320H160C184 270 176 214 182 176C190 120 194 60 168 10Z" fill="#000" opacity=".12"/></g></g>
+<g class="pie d"><use href="#planta" transform="matrix(-1 0 0 1 440 0)"/></g></svg></button>
+<p class="pie-dibujo" id="pies-nota" aria-live="polite">Tóquenlos. Casi nadie les hace caso.</p></div>
+<div class="datos">
+<article class="prod"><button class="foto " type="button" aria-label="Ampliar la foto"><img src="img/calcetines.jpg" alt="Calcetín verde estirado con las dos manos y los otros tres colores" width="495" height="636" loading="lazy"></button><div><h3>4 pares: verde, azul marino, azul y gris</h3><p>Doctor’s Select. De media caña, transpirables y con costura lisa en la punta. <b>Talla&nbsp;G.</b></p><p class="precio">$429.99</p><p class="llega" data-d="8" data-h="8">Llega el viernes 8 de enero.</p><p class="plazo si">A tiempo para el 11, si lo piden a más tardar el 3 de enero</p><a class="boton" href="https://a.co/d/04A6Yvhc" target="_blank" rel="noopener">Ver en Amazon</a></div></article>
+</div>
+</div>
+<div class="der">
+<div class="titulo"><h2>Calcetines</h2><p>De los que se hacen para personas con diabetes, sin resorte apretado.</p></div>
+<div class="historia">
+<p>No soy diabético, pero se ven muy cómodos. En el transcurso de las consultas paso mucho tiempo sentado, y un calcetín que no aprieta la pierna por lo menos no le estorba a la circulación. Se me hacen una buena opción.</p>
+<p>Los pies son de lo que menos se ve en la cotidianidad, y eso hace que también sean de lo menos cuidado. A las manos les toca crema, les toca saludo y hasta anillo. Los pies, en cambio, casi no reciben mantenimiento hasta que protestan. Unos calcetines cómodos pueden ser un buen inicio para consentirlos.</p>
+</div>
+</div>
+</div></section>
+
+<section class="banda papel" id="boxers"><div class="ancho regalo">
+<div class="izq">
+<div class="dibujo"><button class="tocar" id="tela" type="button" aria-label="Cambiar el diseño del bóxer" style="max-width:420px"><svg viewBox="40 34 320 282" aria-hidden="true">
+<use href="#f-boxer" fill="#45454F"/><use class="t" href="#f-boxer" fill="url(#t-puntos)" style="opacity:0"/><use class="t" href="#f-boxer" fill="url(#t-barras)" style="opacity:0"/>
+<path d="M322 92C330 160 340 228 350 288L290 297C294 220 290 150 276 92Z" fill="#000" opacity=".18"/><path d="M158 96C146 150 158 194 195 214M242 96C254 150 242 194 205 214M200 96V212" fill="none" stroke="#fff" stroke-opacity=".45" stroke-width="2.500"/><path d="M53 272L178 290M347 272L222 290" fill="none" stroke="#fff" stroke-opacity=".45" stroke-width="2.500" stroke-dasharray="5 4"/>
+<g id="resorte-bx" style="transform-origin:200px 72px"><use id="cintura" href="#f-cintura" fill="#C8203A"/><use href="#f-cintura" fill="url(#resorte)" opacity=".5"/><text x="200" y="84" text-anchor="middle" font-family="Dela Gothic One,Figtree,sans-serif" font-size="33" fill="#fff">XL</text></g></svg></button>
+<p class="pie-dibujo" id="tela-nota" aria-live="polite">Tóquenlos. Vienen tres distintos.</p></div>
+<div class="datos">
+<article class="prod"><button class="foto entera" type="button" aria-label="Ampliar la foto"><img src="img/boxers.jpg" alt="Tres bóxers: de puntos, liso negro y de barras rojas" width="544" height="570" loading="lazy"></button><div><h3>Paquete de 3</h3><p>Pair of Thieves. Malla transpirable de poliéster y elastano. <b>Talla&nbsp;XL.</b></p><p class="precio">$815.82</p><p class="llega" data-d="11" data-h="12" data-r="1">Llega el martes 12 de enero, o el lunes 11 con envío rápido.</p><p class="plazo">A tiempo para el 11 solo con envío rápido</p><a class="boton" href="https://a.co/d/090dsaw6" target="_blank" rel="noopener">Ver en Amazon</a></div></article>
+</div>
+</div>
+<div class="der">
+<div class="titulo"><h2>Bóxers</h2><p>Ropa interior cómoda para talla extra.</p></div>
+<div class="historia">
+<p>Para quienes somos de tallas extras, no toda la ropa interior es agradable. Hay bóxers que se enrollan, otros que aprietan donde no deben, y uno se pasa el día acomodándose con disimulo. Estos suelen ser una buena opción, cómoda y en talla XL.</p>
+<p>La marca se llama Pair of Thieves y Amazon la tradujo tal cual, «Par de ladrones», así que hasta los bóxers parecen de Guy Ritchie. Ya sé que no es el regalo más vistoso para abrir frente a todos, pero es de los que más se agradecen un martes a las cinco de la tarde.</p>
+</div>
+</div>
+</div></section>
+
+<style>
+#maleta{max-width:440px;margin-inline:auto}
+#maleta .tapa{transform-origin:220px 214px;transition:transform .6s cubic-bezier(.4,.1,.2,1)}#maleta .forro{transform-origin:220px 214px;transform:scaleY(0);transition:transform .6s cubic-bezier(.4,.1,.2,1)}
+#maleta .todo{transform:translateY(-76px);transition:transform .5s}#maleta.abierta .todo{transform:none}#maleta .dentro{transform:translateY(150px);transition:transform .45s ease-in}#maleta .aroma{opacity:0;stroke-dasharray:90;stroke-dashoffset:90;transition:opacity .3s,stroke-dashoffset 1.200s}
+#maleta.abierta .tapa{transform:translateY(-178px) scaleY(.12)}#maleta.abierta .forro{transform:none}#maleta.abierta .dentro{transform:none;transition:transform .6s cubic-bezier(.2,1.200,.4,1) .3s}#maleta.abierta .aroma{opacity:.9;stroke-dashoffset:0;transition:opacity .3s .7s,stroke-dashoffset 1.400s .7s}
+.fragmento{margin-top:30px;padding:24px;border-radius:14px;background:rgba(0,0,0,.2);font-size:18px}.fragmento h3{margin-bottom:12px}.fragmento small{display:block;font-size:15px;line-height:1.5;opacity:.86;margin-top:14px}
+</style>
+<section class="banda vino" id="perfume"><div class="ancho regalo">
+<div class="izq">
+<div class="dibujo"><svg id="maleta" viewBox="24 6 392 372" role="img" aria-label="La maleta de mi tío Chino, con el perfume adentro">
+<defs><clipPath id="hueco"><path d="M0 -60H440V360H0Z"/></clipPath><pattern id="rombos" width="34" height="34" patternUnits="userSpaceOnUse"><path d="M0 0H34V34H0Z" fill="#8ECDF3"/><path d="M17 2L32 17L17 32L2 17Z" fill="#6DB6E2"/></pattern></defs>
+<g class="todo"><g class="forro"><path d="M58 34H382Q396 34 397 48L402 214H38L43 48Q44 34 58 34Z" fill="#7A4A22"/><path d="M68 46H372Q382 46 383 56L387 214H53L57 56Q58 46 68 46Z" fill="url(#rombos)"/><path d="M55 150Q220 172 385 150L387 214H53Z" fill="#5FA9D6"/><path d="M55 150Q220 172 385 150" fill="none" stroke="#fff" stroke-width="5" stroke-dasharray="3 7"/></g>
+<g clip-path="url(#hueco)"><g class="dentro lima"><path d="M70 214Q74 190 100 190H196V240H70Z" fill="#fff"/><path d="M84 206H190" stroke="#C9DCE8" stroke-width="4"/><path d="M262 240V196Q312 186 366 198V240Z" fill="#FFC72C"/><path d="M270 212Q314 204 360 214" fill="none" stroke="#D99E00" stroke-width="4"/><use href="#frasco" x="150" y="72" width="160" height="168"/></g></g>
+<g fill="none" stroke="#FFE1D6" stroke-width="6" stroke-linecap="round"><path class="aroma" d="M206 66C196 50 216 40 206 20"/><path class="aroma" d="M232 62C222 46 242 34 232 12"/><path class="aroma" d="M258 68C248 52 268 42 258 24"/></g>
+<g class="tapa"><path d="M56 150H384Q400 150 400 166V214H40V166Q40 150 56 150Z" fill="#CF9553"/><path d="M40 200H400V214H40Z" fill="#000" opacity=".16"/><path d="M108 150h28v64h-28zM304 150h28v64h-28z" fill="#7A4A22"/></g>
+<path d="M40 214H400V348Q400 364 384 364H56Q40 364 40 348Z" fill="#CF9553"/><path d="M40 318H400V348Q400 364 384 364H56Q40 364 40 348Z" fill="#000" opacity=".13"/><path d="M40 214H400V221H40Z" fill="#FFE2B8" opacity=".6"/>
+<path d="M108 214h28v150h-28zM304 214h28v150h-28z" fill="#7A4A22"/><path d="M104 236h36v24h-36zM300 236h36v24h-36z" fill="#FFC72C"/><path d="M114 243h16v10h-16zM310 243h16v10h-16z" fill="#7A4A22"/>
+<path d="M40 322L82 364H56Q40 364 40 348ZM400 322L358 364H384Q400 364 400 348Z" fill="#7A4A22"/>
+<path d="M182 234V250Q182 266 198 266H242Q258 266 258 250V234" fill="none" stroke="#7A4A22" stroke-width="11" stroke-linecap="round"/><path d="M174 226h16v14h-16zM250 226h16v14h-16z" fill="#FFC72C"/>
+<g transform="rotate(7 246 262)"><path d="M246 264L228 288" stroke="#3A0A1B" stroke-width="2.500"/><path d="M176 284H270Q276 284 276 290V322Q276 328 270 328H176Q170 328 170 322V290Q170 284 176 284Z" fill="#fff"/><text x="223" y="312" text-anchor="middle" font-family="Figtree,sans-serif" font-weight="800" font-size="19" fill="#3A0A1B">Tío Chino</text></g></g>
+</svg>
+<div style="text-align:center"><button class="ficha" id="abrir" type="button" aria-expanded="false" style="margin-top:14px">Abrir la maleta</button></div></div>
+<div class="datos">
+<article class="prod"><button class="foto entera" type="button" aria-label="Ampliar la foto"><img src="img/eternity.jpg" alt="Frasco de Eternity for Men de Calvin Klein" width="480" height="710" loading="lazy"></button><div><h3>Eternity for Men, 200&nbsp;ml</h3><p>Calvin Klein, <i>eau de toilette</i>. Notas de mandarina, lavanda, salvia y sándalo.</p><p class="precio">$859.00</p><p class="llega" data-d="10" data-h="10" data-x=" con Prime">Llega el domingo 10 de enero con Prime.</p><p class="plazo si">A tiempo para el 11, si lo piden a más tardar el 1 de enero</p><a class="boton" href="https://a.co/d/064bvwtH" target="_blank" rel="noopener">Ver en Amazon</a></div></article>
+</div>
+</div>
+<div class="der">
+<div class="titulo"><h2>El perfume de mi tío Chino</h2><p>Eternity, de Calvin Klein. Lo conocí en una maleta ajena.</p></div>
+<div class="historia">
+<p>Hace unos meses me acordé de este perfume. Lo usaba mi tío Chino y lo guardaba en su maleta; cuando él se iba, yo lo sacaba para olerlo. Una vez, con mucha pena, le pregunté si podía ponérmelo, y él me respondió: «Si vas a ir con una muchacha, sí». Y yo de: «Ah, sí». Solo quería saber cómo era oler a perfume, como alguien que supiera arreglarse.</p>
+<p>He de reconocer que mi tío Martín y mi tío Chino fueron mis breves figuras masculinas en el vestir. Con el tiempo fue difícil saber cómo es que se vestía un «caballero», lenguaje de un México de época dorada. Si ven los videos de Televisa de cuando salían a entrevistar a las personas en la calle, en los años 80 (como <a href="https://www.youtube.com/watch?v=BAyrUuPZq4s" target="_blank" rel="noopener">este, de 1988</a>), su vestimenta era genial.</p>
+<p>Recuerdo su olor agradable, y todavía no sé si fue porque me dijo que sí o porque de verdad sus notas son ricas. Se llama Eternity y, viendo lo que me ha durado el recuerdo, el nombre no exagera. De los perfumes, este sería la primera opción.</p>
+<div class="fragmento"><p>Los olores no caben en la cabeza, así que uno los va dejando encargados en otra parte: en una maleta, en el cuello de una chamarra, en el cajón de un tío. El perfume de otro es la única pertenencia que se puede tomar prestada sin que a su dueño le falte nada: se destapa el frasco, se respira un poco de la persona y se vuelve a cerrar con cuidado, como si no hubiera pasado nada, y sí pasó. El día que por fin dan permiso de ponérselo, ya no huele a fruta ni a madera, huele a que a uno le dijeron que sí, y esa es una nota que los fabricantes no ponen en la caja. Será por eso que hay perfumes que no se terminan cuando se termina el frasco.</p>
+<small>Escrito al estilo de Pablo Fernández Christlieb, a partir de <cite>La sociedad mental</cite> (2004).</small></div>
+</div>
+</div>
+</div></section>
+
+<section class="banda cielo" id="perfumes"><div class="ancho regalo">
+<div class="izq">
+<div class="dibujo"><svg viewBox="0 6 440 368" role="img" aria-label="Un frasco entre cipreses, con un racimo de uvas" style="max-width:440px;margin-inline:auto">
+<path d="M16 334Q52 262 136 286Q220 244 306 282Q392 256 426 334Z" fill="#1D5545" opacity=".32"/>
+<g opacity=".72"><use href="#cipres" x="78" y="126" width="60" height="180"/><use href="#cipres" x="292" y="112" width="64" height="192"/></g>
+<use href="#cipres" x="14" y="44" width="92" height="276"/><use href="#cipres" x="338" y="66" width="86" height="258"/>
+<path d="M8 326Q220 290 432 326Q444 370 400 372H40Q-4 370 8 326Z" fill="#8A1A40"/><path d="M12 346Q220 330 428 346Q428 370 400 372H40Q10 370 12 346Z" fill="#000" opacity=".18"/>
+<ellipse cx="220" cy="336" rx="78" ry="11" fill="#000" opacity=".25"/>
+<use href="#frasco2" x="92" y="78" width="256" height="269"/>
+<path d="M432 30C392 10 352 30 300 20C270 14 246 22 226 34" fill="none" stroke="#5C3A1E" stroke-width="7" stroke-linecap="round"/><path d="M300 20C296 34 300 44 296 56" fill="none" stroke="#5C3A1E" stroke-width="5" stroke-linecap="round"/>
+<path d="M352 24C338 44 344 68 366 76C388 66 392 42 378 24C370 30 360 30 352 24ZM246 26C230 36 226 56 238 70C256 72 268 58 266 40C260 38 250 34 246 26Z" fill="#3C8A6E"/><path d="M364 30C362 46 364 60 366 74M248 32C246 46 242 56 238 68" fill="none" stroke="#1D5545" stroke-width="3" stroke-linecap="round"/>
+<g fill="#8A1A40"><circle cx="280" cy="62" r="12"/><circle cx="302" cy="60" r="12"/><circle cx="322" cy="66" r="11"/><circle cx="290" cy="80" r="12"/><circle cx="312" cy="82" r="12"/><circle cx="300" cy="99" r="12"/><circle cx="306" cy="118" r="10"/></g><g fill="#fff" opacity=".4"><circle cx="276" cy="58" r="3"/><circle cx="298" cy="56" r="3"/><circle cx="319" cy="62" r="3"/><circle cx="286" cy="76" r="3"/><circle cx="308" cy="78" r="3"/><circle cx="296" cy="95" r="3"/><circle cx="303" cy="114" r="2.500"/></g>
+</svg></div>
+<div class="datos">
+<article class="prod sin"><div><h3>Cypress &amp; Grapevine Cologne Intense, 100&nbsp;ml</h3><p>Jo Malone London. Notas de ciprés, vid y ámbar.</p><p class="precio">$4,600.00</p><p>La entrega la indica la tienda al comprar.</p><a class="boton" href="https://www.elpalaciodehierro.com/jo-malone-london-perfume-cypress-grapevine-cologne-intense-eau-de-parfum-100-ml-unisex-43041752.html" target="_blank" rel="noopener">Ver en El Palacio de Hierro</a><p class="otra">También hay de 50 ml: <a href="https://ultrafemme.com/jo-malone-london-cypress-grapevine-cologne-intense-50-ml-000326893/" target="_blank" rel="noopener">$2,879.00 en Ultrafemme</a>, más $350 de envío, en 7 a 14 días hábiles.</p></div></article>
+</div>
+</div>
+<div class="der">
+<div class="titulo"><h2>El perfume que anuncia Tom Hardy</h2><p>Cypress &amp; Grapevine, de Jo Malone London.</p></div>
+<div class="historia">
+<p>Este regresa al tema de Guy Ritchie: Tom Hardy es Handsome Bob en <i>RocknRolla</i>, una de <a href="#peliculas">las tres películas de arriba</a>. Y el comercial del perfume lo escribió su papá, Chips Hardy, así que también viene con familia.</p>
+<p>Huele a ciprés, a vid y a ámbar, más a madera que a fruta. De los perfumes, sería la segunda opción.</p>
+</div>
+</div>
+</div></section>
+
+<style>
+.cierre p{font-size:clamp(20px,2.600vw,26px);line-height:1.5;max-width:32em}.cierre .firma{font:400 30px/1.1 "Dela Gothic One",Figtree,sans-serif;margin-top:22px}
+.fuentes{margin-top:44px;padding-top:18px;border-top:2px solid var(--linea);font-size:15px;line-height:1.55;opacity:.85;max-width:70ch}
+</style>
+<footer class="banda noche cierre"><div class="ancho">
+<p>Si algo de aquí les acomoda, se los voy a agradecer, y si no, también. Uno termina hecho de lo que su familia le va poniendo encima: a veces un suéter, a veces un permiso, como el de mi tío Chino.</p>
+<p class="firma">Jesús</p>
+<div class="fuentes">Dónde ver las películas: <a href="https://www.justwatch.com/mx" target="_blank" rel="noopener">JustWatch México</a>, consultado el 31 de diciembre de 2026. La oferta cambia seguido; la página de cada película tiene lo vigente. <a href="#inicio">Volver al perchero</a></div>
+</div></footer>
+
+<dialog id="foto"><img id="foto-img" src="" alt=""><button class="boton" id="foto-x" type="button">Cerrar</button></dialog>
+
+<script>
+{
+const $=i=>document.getElementById(i);
+
+const marca=(g,b)=>{for(const x of $(g).querySelectorAll('button'))x.setAttribute('aria-pressed',x===b)};
+
+const DS=['dom','lun','mar','mié','jue','vie','sáb'],DL=['domingo','lunes','martes','miércoles','jueves','viernes','sábado'],MS=['ene','feb','mar','abr','may','jun','jul','ago','sep','oct','nov','dic'],ML=['enero','febrero','marzo','abril','mayo','junio','julio','agosto','septiembre','octubre','noviembre','diciembre'];
+const base=new Date(2026,11,31),cumple=new Date(2027,0,11),ahora=new Date();
+let hoy=new Date(ahora.getFullYear(),ahora.getMonth(),ahora.getDate());if(hoy<base)hoy=base;
+const suma=(f,n)=>new Date(f.getFullYear(),f.getMonth(),f.getDate()+n),faltan=Math.round((cumple-hoy)/864e5);
+const corto=f=>`${DS[f.getDay()]} ${f.getDate()} ${MS[f.getMonth()]}`,largo=f=>`${DL[f.getDay()]} ${f.getDate()} de ${ML[f.getMonth()]}`,fecha=f=>`${f.getDate()} de ${ML[f.getMonth()]}`;
+$('faltan').textContent=faltan>1?`faltan ${faltan} días`:faltan===1?'es mañana':faltan===0?'es hoy':'ya pasó, pero todavía se vale';
+$('hoy').textContent=largo(hoy);
+for(const f of document.querySelectorAll('.fila[data-d]')){const d=+f.dataset.d,h=+f.dataset.h,x=suma(hoy,d),y=suma(hoy,h),e=f.querySelector('em');
+e.textContent=d===h?corto(x):x.getMonth()===y.getMonth()?`${x.getDate()} ${h-d>1?'a':'o'} ${y.getDate()} ${MS[y.getMonth()]}`:`${x.getDate()} ${MS[x.getMonth()]} a ${y.getDate()} ${MS[y.getMonth()]}`;e.classList.toggle('ok',faltan>=0&&h<=faltan)}
+for(const c of document.querySelectorAll('.llega')){const d=+c.dataset.d,h=+c.dataset.h,x=suma(hoy,d),y=suma(hoy,h),r=c.dataset.r,q=c.nextElementSibling,lim=suma(cumple,-h);
+c.textContent=r?`Llega el ${largo(y)}, o el ${largo(x)} con envío rápido.`:d===h?`Llega el ${largo(x)}${c.dataset.x||''}.`:x.getMonth()===y.getMonth()?`Llega entre el ${x.getDate()} y el ${fecha(y)}.`:`Llega entre el ${fecha(x)} y el ${fecha(y)}.`;
+q.classList.toggle('si',faltan>=0&&h<=faltan);
+q.textContent=faltan<0?'':h<faltan?`A tiempo para el 11, si lo piden a más tardar el ${fecha(lim)}`:h===faltan?'A tiempo para el 11 si lo piden hoy':d<=faltan?(r?'A tiempo para el 11 solo con envío rápido':'Muy justo para el 11'):'Llegaría después del 11'}
+const filas=$('filas'),raya=$('dia');let orden='f';
+const ordena=()=>{const v=[...filas.querySelectorAll('.fila')].sort((x,y)=>x.dataset[orden]-y.dataset[orden]);v.forEach(x=>filas.append(x));
+raya.hidden=orden!=='f'||faltan<0;if(!raya.hidden)filas.insertBefore(raya,v.find(x=>!(+x.dataset.h<=faltan&&x.dataset.d))||null)};
+$('orden').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;marca('orden',b);orden=b.dataset.k;ordena()});
+ordena();
+
+const cual={gris:'El gris',cafe:'El café',azul:'El azul'},bajo={playera:'con playera, para un día cualquiera.',camisa:'con camisa, para la consulta.',corbata:'con camisa y corbata, como Raymond.',alto:'con cuello alto, para cuando sí hace frío.'};
+let car='gris',capa='playera';
+const viste=()=>{for(const g of document.querySelectorAll('#vestir .cd'))g.classList.toggle('on',g.dataset.c===car);
+for(const g of document.querySelectorAll('#vestir .capa'))g.classList.toggle('on',g.dataset.capa===capa);
+$('capa-nota').textContent=cual[car]+' '+bajo[capa]};
+const ponCar=v=>{car=v;marca('cual',$('cual').querySelector(`[data-v=${v}]`));viste()};
+$('cual').addEventListener('click',e=>{const b=e.target.closest('button');if(b)ponCar(b.dataset.v)});
+$('capas').addEventListener('click',e=>{const b=e.target.closest('button');if(b){capa=b.dataset.v;marca('capas',b);viste()}});
+for(const a of document.querySelectorAll('.riel [data-c]'))a.addEventListener('click',()=>ponCar(a.dataset.c));
+
+const P='Prime Video',H='HBO Max',N='Netflix',D='Disney+',A='Apple TV',G='Gratis con anuncios',jw='https://www.justwatch.com/mx/pelicula/';
+const pelis=[
+['RocknRolla',2008,'',[H],'','rocknrolla',1],
+['Snatch',2000,'Cerdos y diamantes',[H],'','snatch-cerdos-y-diamantes',1],
+['The Gentlemen',2019,'Los señores de la mafia',[P,H,N],'','the-gentlemen-los-senores-de-la-mafia',1],
+['Lock, Stock and Two Smoking Barrels',1998,'',[],'Con costo extra en Prime Video (canales Cindie o Lionsgate+)','lock-stock-and-two-smoking-barrels'],
+['Swept Away',2002,'Barridos por la marea',[],'Solo en renta','swept-away'],
+['Revolver',2005,'',[P,G],'Prime Video, y gratis en Tubi o Pluto TV','revolver'],
+['Sherlock Holmes',2009,'',[H,A],'','sherlock-holmes'],
+['Sherlock Holmes: A Game of Shadows',2011,'Juego de sombras',[H],'','sherlock-holmes-juego-de-sombras'],
+['The Man from U.N.C.L.E.',2015,'Operación U.N.C.L.E.',[H],'','operacion-u-n-c-l-e'],
+['King Arthur: Legend of the Sword',2017,'Rey Arturo',[H],'','rey-arturo-la-leyenda-de-excalibur'],
+['Aladdin',2019,'',[D],'','aladdin-2019'],
+['Wrath of Man',2021,'Despierta la furia',[],'En renta, o con costo extra en MGM+ o Universal+','despierta-la-furia'],
+['Operation Fortune',2023,'El gran engaño',[P,H],'','five-eyes'],
+['The Covenant',2023,'El pacto',[P],'','guy-ritchies-the-covenant'],
+['The Ministry of Ungentlemanly Warfare',2024,'El ministerio de la guerra sucia',[P],'','the-ministry-of-ungentlemanly-warfare'],
+['Fountain of Youth',2025,'La fuente de la eterna juventud',[A],'','fountain-of-youth-2025'],
+['In the Grey',2026,'En la zona gris',[P],'','in-the-grey']];
+const une=a=>a.length<2?a.join(''):a.slice(0,-1).join(', ')+' y '+a[a.length-1];
+const fila=(p,i)=>`<a class="peli${p[6]?'':' enl'}" data-i="${i}" href="${jw+p[5]}" target="_blank" rel="noopener"><b>${p[0]}</b><small>${p[1]}${p[2]?', <i>'+p[2]+'</i>':''}</small><small>${p[4]||une(p[3])}</small></a>`;
+$('tres').innerHTML=pelis.map((p,i)=>p[6]?fila(p,i):'').join('');
+$('lista').innerHTML=pelis.map((p,i)=>p[6]?'':fila(p,i)).join('');
+$('plataformas').innerHTML=[P,H,N,D,A,G].map(n=>`<button class="ficha" type="button" aria-pressed="false">${n}</button>`).join('');
+const tengo=new Set(),cuantas=s=>pelis.filter(p=>p[3].some(x=>s.has(x))).length;
+const pinta=()=>{const n=cuantas(tengo);
+for(const a of document.querySelectorAll('.peli')){const si=pelis[a.dataset.i][3].some(x=>tengo.has(x));a.classList.toggle('no',tengo.size>0&&!si);a.classList.toggle('si',tengo.size>0&&si)}
+$('cuenta').textContent=tengo.size?`Con ${une([...tengo].map(x=>x===G?'lo que hay gratis':x))} pueden ver ${n} de las ${pelis.length}.`:`Son ${pelis.length}. Entre Prime Video y HBO Max se cubren ${cuantas(new Set([P,H]))}, incluidas las tres primeras.`};
+$('plataformas').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;const n=b.textContent;tengo.has(n)?tengo.delete(n):tengo.add(n);b.setAttribute('aria-pressed',tengo.has(n));pinta()});
+pinta();
+
+const forma=k=>{const L=(a,b)=>+(a+(b-a)*k).toFixed(1),m=x=>+(400-x).toFixed(1);
+const hx=L(90,103),hy=L(74,76),c1=[L(68,88),L(98,102)],c2=[L(44,72),142],so=[L(32,62),L(180,184)],si=[L(90,104),L(208,198)],ax=L(112,124),w=L(112,152),b=L(112,138);
+return `M150 46C128 54 ${L(106,116)} 62 ${hx} ${hy}C${c1} ${c2} ${so}L${si}L${ax} 172C${L(112,134)} 212 ${w} 246 ${w} 284C${w} 322 ${b} 350 ${b} 384Q200 394 ${m(b)} 384C${m(b)} 350 ${m(w)} 322 ${m(w)} 284C${m(w)} 246 ${m(L(112,134))} 212 ${m(ax)} 172L${m(si[0])} ${si[1]}L${m(so[0])} ${so[1]}C${m(c2[0])} ${c2[1]} ${m(c1[0])} ${c1[1]} ${m(hx)} ${hy}C${m(L(106,116))} 62 272 54 250 46C236 78 164 78 150 46Z`};
+const sombra=k=>{const L=(a,b)=>+(a+(b-a)*k).toFixed(1);const ax=L(288,276),w=L(288,248),b=L(288,262);return `M${ax} 172C${L(288,266)} 212 ${w} 246 ${w} 284C${w} 322 ${b} 350 ${b} 384Q${b-20} 387 ${b-40} 388C${L(262,216)} 330 ${L(266,214)} 250 ${L(262,238)} 190Z`};
+$('fantasma').setAttribute('d',forma(0).replace(/C236 78 164 78 150 46Z$/,''));
+const corta=()=>{const k=$('corte').value/100;$('cl').setAttribute('d',forma(k));$('cl-sombra').setAttribute('d',sombra(k));
+$('fantasma').setAttribute('opacity',Math.min(.75,k*3));
+$('arrugas').setAttribute('opacity',Math.max(0,(k-.25)*1.100));$('arrugas').setAttribute('d','M130 184L152 200M270 184L248 200M164 262Q200 276 236 262M162 286Q200 300 238 286M164 310Q200 322 236 310');
+$('veredicto').textContent=k<.16?'Clásico. Así, por favor.':k<.62?'Slim fit. Aquí ya no.':'Ajustado. Mucho menos.'};
+$('corte').addEventListener('input',corta);corta();
+
+const pares=['Verdes','Azul marino','Azules','Grises'];let par=0;
+$('pies').addEventListener('click',()=>{const c=$('pies').classList;c.remove('mueve','p'+par);par=(par+1)%4;void $('pies').offsetWidth;c.add('mueve','p'+par);$('pies-nota').textContent=`${pares[par]}. Son cuatro pares.`});
+
+const telas=[['Liso','#C8203A'],['De puntos','#2B3A63'],['De barras','#1C1C22']];let te=0;
+$('tela').addEventListener('click',()=>{te=(te+1)%3;document.querySelectorAll('#tela .t').forEach((t,i)=>t.style.opacity=te===i+1?1:0);$('cintura').setAttribute('fill',telas[te][1]);
+const r=$('resorte-bx').classList;r.remove('estira');void $('tela').offsetWidth;r.add('estira');$('tela-nota').textContent=`${telas[te][0]}. Vienen tres distintos.`});
+
+$('abrir').addEventListener('click',()=>{const a=$('maleta').classList.toggle('abierta');$('abrir').setAttribute('aria-expanded',a);$('abrir').textContent=a?'Cerrarla antes de que vuelva':'Abrir la maleta'});
+
+for(const b of document.querySelectorAll('.foto'))b.addEventListener('click',()=>{const m=b.querySelector('img');$('foto-img').src=m.src;$('foto-img').alt=m.alt;$('foto').showModal()});
+$('foto-x').addEventListener('click',()=>$('foto').close());$('foto').addEventListener('click',e=>{if(e.target===$('foto'))$('foto').close()});
+}
+</script>
+</body>
+</html>
